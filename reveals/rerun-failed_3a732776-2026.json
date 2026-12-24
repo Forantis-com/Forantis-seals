@@ -1,0 +1,107 @@
+{
+ "flag": {
+  "buyer": {
+   "name": "Hansel Oy",
+   "nuts": "FI1B1",
+   "org_id": "0988084-1"
+  },
+  "country": "FI",
+  "created_at": "2026-12-08T14:04:14Z",
+  "expected_date": null,
+  "flag_id": "rerun-failed:732776-2026",
+  "likely": {
+   "from": "2026-10-25",
+   "rule_record": {
+    "chance": 39.52,
+    "evidence_path": "evidence/backtest-likely-window-2026-12-08/results.json",
+    "hits": 310,
+    "lift": 7.8441,
+    "median_lead_days": 9.0,
+    "n": 1550,
+    "population": "Held-out: the rule's FI TED signals published 2025-26 (1550), the same signals and random-date control as its original backtest; window set from the 350 hits among 908 training signals (published 2023-24); 0 of 1000 random-date draws as good. Definition: evidence/backtest-likely-window-2026-12-08/README.md",
+    "tested_on": [
+     "FI"
+    ],
+    "window": "+3..+22 days after the award notice"
+   },
+   "to": "2026-11-13"
+  },
+  "playbook": [
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Set a Hilma alert on this buyer and check its procurement plan"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Request the current contract, award decision and comparison table"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Line up references and partners"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Bid / no-bid when the call is published"
+   }
+  ],
+  "published": null,
+  "respond_by": null,
+  "rule_id": "rerun-failed",
+  "signal": {
+   "date": "2026-10-22",
+   "id": "732776-2026",
+   "kind": "lot-closed-no-winner",
+   "source": "ted",
+   "title": "Teknologian tutkimuskeskus VTT Oy - Toimitilaturvallisuuden asiantuntijapalvelut 2022–2026 (DPS) - Turvallisuussuunnittelupalvelut",
+   "url": "https://ted.europa.eu/en/notice/-/detail/732776-2026"
+  },
+  "status": "window-open",
+  "subject": {
+   "cpv_group": "79",
+   "label": "Business services: law, marketing, consulting, recruitment, printing and security",
+   "title": "Teknologian tutkimuskeskus VTT Oy - Toimitilaturvallisuuden asiantuntijapalvelut 2022–2026 (DPS) - Turvallisuussuunnittelupalvelut"
+  },
+  "value_eur": null,
+  "window": {
+   "from": "2026-10-23",
+   "to": "2026-12-21"
+  }
+ },
+ "flag_id": "rerun-failed:732776-2026",
+ "outcome": {
+  "as_of": "2026-12-24",
+  "call": null,
+  "note": "Not part of the proof: the call is public, check it at its URL.",
+  "result": "miss",
+  "status": "window-passed"
+ },
+ "proof": {
+  "index": 1507,
+  "leaves": 2173,
+  "path": [
+   "943608c212be4119f0c6e98a7b82653d611d4da833a4edf602d9e9b1164aecec",
+   "79211555fc43e98ce760deb2377519fb6795c2fe0f5ad59ee5445fc49cfbf097",
+   "24ece7131b6880e4d1a61d2245b3442be3237d6fd66bef701ec7b8348cefdf06",
+   "ea9a7d878d7210da73a52025fe0a69ebfa4e8cb195e4a44b4cfbeddcd1df61a2",
+   "0b6919919e2a947cf98213a9baf70f258430b2b8c0cead168628a8313f4b7a9e",
+   "dee4eabe21b1aadb4cd2ccc6a0873aed78f3e9f95cb28699c37bd804cfd74153",
+   "57c21e35aff3e643e41b35f99d7cf8c8592adacf3bed72f9570e37f10bc2bd66",
+   "f7c698544a34ba91c06d395f81981d0a0783435eba60492c635e681c312872ae",
+   "7311d56f16c93c879bc319a6da1a56d5b4b97c27598d9c9728ed134725e0b9e2",
+   "bca8a1d5c9d1d4f7db675aeb9ba26a99f8bee14582cdc3ad76ccb60d2ef89294",
+   "e81aa7adae670dc075bf64f0a17d8a5440cd23cef58cf6c2cefac07220e46712",
+   "c3473dc28d7ed7c592993667709ec0c6b8de3999e9ba9de5d1a311aff585612b"
+  ]
+ },
+ "salt": "65cc71be531a835f8a97f53e4a23f5bb",
+ "seal": {
+  "file": "seals/2026-12-21.json",
+  "merkle_root": "1e884bf325958b1c9af97ccb54b34bed8f26bfb8faea48d8ac7c81b2c455be22",
+  "n": 14,
+  "sealed_at": "2026-12-21T04:15:04Z"
+ }
+}

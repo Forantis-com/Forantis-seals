@@ -1,0 +1,110 @@
+{
+ "flag": {
+  "buyer": {
+   "name": "Pori Energia Sähköverkot Oy",
+   "nuts": "FI196",
+   "org_id": "2042723-9"
+  },
+  "country": "FI",
+  "created_at": "2026-12-15T04:15:00Z",
+  "expected_date": null,
+  "flag_id": "rerun-failed:869419-2026",
+  "likely": {
+   "from": "2026-12-18",
+   "rule_record": {
+    "chance": 39.52,
+    "evidence_path": "evidence/backtest-likely-window-2026-12-08/results.json",
+    "hits": 310,
+    "lift": 7.8441,
+    "median_lead_days": 9.0,
+    "n": 1550,
+    "population": "Held-out: the rule's FI TED signals published 2025-26 (1550), the same signals and random-date control as its original backtest; window set from the 350 hits among 908 training signals (published 2023-24); 0 of 1000 random-date draws as good. Definition: evidence/backtest-likely-window-2026-12-08/README.md",
+    "tested_on": [
+     "FI"
+    ],
+    "window": "+3..+22 days after the award notice"
+   },
+   "to": "2027-01-06"
+  },
+  "playbook": [
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Set a Hilma alert on this buyer and check its procurement plan"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Request the current contract, award decision and comparison table"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Line up references and partners"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Bid / no-bid when the call is published"
+   }
+  ],
+  "published": null,
+  "respond_by": null,
+  "rule_id": "rerun-failed",
+  "signal": {
+   "date": "2026-12-15",
+   "id": "869419-2026",
+   "kind": "lot-closed-no-winner",
+   "source": "ted",
+   "title": "Sähköverkon käytön palvelut",
+   "url": "https://ted.europa.eu/en/notice/-/detail/869419-2026"
+  },
+  "status": "window-open",
+  "subject": {
+   "cpv_group": "65",
+   "label": "Public utilities",
+   "title": "Sähköverkon käytön palvelut"
+  },
+  "value_eur": null,
+  "window": {
+   "from": "2026-12-16",
+   "to": "2027-02-13"
+  }
+ },
+ "flag_id": "rerun-failed:869419-2026",
+ "outcome": {
+  "as_of": "2026-12-24",
+  "call": {
+   "date": "2026-12-22",
+   "id": "893583-2026",
+   "kind": "call",
+   "source": "ted",
+   "title": "Sähköverkon käytön palvelut",
+   "url": "https://ted.europa.eu/en/notice/-/detail/893583-2026"
+  },
+  "note": "Not part of the proof: the call is public, check it at its URL.",
+  "result": "hit",
+  "status": "published"
+ },
+ "proof": {
+  "index": 2052,
+  "leaves": 2173,
+  "path": [
+   "017916e5f3d020dfaaac32b1742bd96c00c7f8697a35b524d28be9aef200b4a1",
+   "f48d19a217129772a05191c8b6fedaf1d518c92416e025730bcfa9cd848dfe9d",
+   "394555ff1b2873fb13e06d10f0d80632a5bbe6d71fb1f4a2a9c1c7d282f02dd1",
+   "62aa9242119148631278df6ca3e96dfb1da8f36c6ba983c0d6162bae93d145a2",
+   "69b46cf97b631822b5fe67f75eef5e860c65c34d2e83688970873119ec0ecf93",
+   "483ff9727f19b22beae8693c82e43a89387cc2ac6eeb9537801f6fa55151c4f8",
+   "3f362caae5550ca8c0674a3b5eb13559404eb00c4bc2399e40a154d149e851c0",
+   "4daf6d4b6b59ffcba7b8caac7cc281c4bf601060abe421f648a2ad444ee27d6b"
+  ]
+ },
+ "salt": "d604022410bc5947eb27be2b4f50174a",
+ "seal": {
+  "file": "seals/2026-12-21.json",
+  "merkle_root": "1e884bf325958b1c9af97ccb54b34bed8f26bfb8faea48d8ac7c81b2c455be22",
+  "n": 14,
+  "sealed_at": "2026-12-21T04:15:04Z"
+ }
+}

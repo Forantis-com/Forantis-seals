@@ -1,0 +1,114 @@
+{
+ "flag": {
+  "buyer": {
+   "name": "Varsinais-Suomen hyvinvointialue",
+   "nuts": "FI1C1",
+   "org_id": "3221065-1"
+  },
+  "country": "FI",
+  "created_at": "2026-12-08T14:04:14Z",
+  "expected_date": null,
+  "flag_id": "pin-to-cn:661637-2026",
+  "likely": {
+   "from": "2026-11-10",
+   "rule_record": {
+    "chance": 64.23,
+    "evidence_path": "evidence/backtest-likely-window-2026-12-08/results.json",
+    "hits": 260,
+    "lift": 4.048,
+    "median_lead_days": 84.5,
+    "n": 990,
+    "population": "Held-out: the rule's FI TED signals published 2025-26 (990), the same signals and random-date control as its original backtest; window set from the 490 hits among 1148 training signals (published 2023-24); 0 of 1000 random-date draws as good. Definition: evidence/backtest-likely-window-2026-12-08/README.md",
+    "tested_on": [
+     "FI"
+    ],
+    "window": "+46..+144 days after the PIN / market consultation"
+   },
+   "to": "2027-02-16"
+  },
+  "playbook": [
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Watch for the market consultation or PIN and register when it opens"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Answer the RFI or comment on the draft documents"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Line up references and partners"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Bid / no-bid when the call is published"
+   }
+  ],
+  "published": null,
+  "respond_by": "2026-10-09",
+  "rule_id": "pin-to-cn",
+  "signal": {
+   "date": "2026-09-25",
+   "id": "661637-2026",
+   "kind": "market-consultation",
+   "source": "ted",
+   "title": "Tietopyyntö: Veriviljelyautomaatti ja tarvikkeet",
+   "url": "https://ted.europa.eu/en/notice/-/detail/661637-2026"
+  },
+  "status": "window-open",
+  "subject": {
+   "cpv_group": "33",
+   "label": "Medical equipments, pharmaceuticals and personal care products",
+   "title": "Tietopyyntö: Veriviljelyautomaatti ja tarvikkeet"
+  },
+  "value_eur": null,
+  "window": {
+   "from": "2026-09-26",
+   "to": "2027-09-25"
+  }
+ },
+ "flag_id": "pin-to-cn:661637-2026",
+ "outcome": {
+  "as_of": "2026-12-24",
+  "call": {
+   "date": "2026-12-22",
+   "id": "894407-2026",
+   "kind": "call",
+   "source": "ted",
+   "title": "TP53/26EU Veriviljelyautomaatti ja sen tarvikkeet",
+   "url": "https://ted.europa.eu/en/notice/-/detail/894407-2026"
+  },
+  "note": "Not part of the proof: the call is public, check it at its URL.",
+  "result": "hit",
+  "status": "published"
+ },
+ "proof": {
+  "index": 1269,
+  "leaves": 2173,
+  "path": [
+   "824caba7e797d1fec1332e49dd1f5472486933e09d904130af670ccade8875b4",
+   "c0b317c2daed941903755982074aa2614f26fcad326f5d8509031c6f2cd0b9af",
+   "89f1dfabfa3680b4ff7089002c537dcab2d6b18d48337a816a6e5cbde041c35b",
+   "6dcfdf12732d5004f3c847dab449fe570e3f6ea5d567599476f83ef767752295",
+   "313d833e60d94d20a7adc5c2465d9e8eeb7655d78b06733609e061d6381aa157",
+   "a50970a225a1476a2399a7efdeb61fcf4315da3e7761af808867e694d7716ebb",
+   "d693f9a4e2a167a08576e04d6de5f847f57587726566215e2e9917cb6f1fdf03",
+   "19722f0fe319b444201b3ff48674bbb02542ccd19d98be687c2f32bc3b604b58",
+   "ec7fadfb10d7dbacea30d31912007ab4a4d5077a36c8b19178a29d9dc42b9a44",
+   "bca8a1d5c9d1d4f7db675aeb9ba26a99f8bee14582cdc3ad76ccb60d2ef89294",
+   "e81aa7adae670dc075bf64f0a17d8a5440cd23cef58cf6c2cefac07220e46712",
+   "c3473dc28d7ed7c592993667709ec0c6b8de3999e9ba9de5d1a311aff585612b"
+  ]
+ },
+ "salt": "c07b6228577188a1afc78160ca01f24f",
+ "seal": {
+  "file": "seals/2026-12-21.json",
+  "merkle_root": "1e884bf325958b1c9af97ccb54b34bed8f26bfb8faea48d8ac7c81b2c455be22",
+  "n": 14,
+  "sealed_at": "2026-12-21T04:15:04Z"
+ }
+}

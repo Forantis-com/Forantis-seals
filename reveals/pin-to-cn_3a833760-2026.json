@@ -1,0 +1,114 @@
+{
+ "flag": {
+  "buyer": {
+   "name": "HaminaKotka Satama Oy",
+   "nuts": "FI1C7",
+   "org_id": "2380744-8"
+  },
+  "country": "FI",
+  "created_at": "2026-12-08T14:04:14Z",
+  "expected_date": null,
+  "flag_id": "pin-to-cn:833760-2026",
+  "likely": {
+   "from": "2027-01-16",
+   "rule_record": {
+    "chance": 64.23,
+    "evidence_path": "evidence/backtest-likely-window-2026-12-08/results.json",
+    "hits": 260,
+    "lift": 4.048,
+    "median_lead_days": 84.5,
+    "n": 990,
+    "population": "Held-out: the rule's FI TED signals published 2025-26 (990), the same signals and random-date control as its original backtest; window set from the 490 hits among 1148 training signals (published 2023-24); 0 of 1000 random-date draws as good. Definition: evidence/backtest-likely-window-2026-12-08/README.md",
+    "tested_on": [
+     "FI"
+    ],
+    "window": "+46..+144 days after the PIN / market consultation"
+   },
+   "to": "2027-04-24"
+  },
+  "playbook": [
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Watch for the market consultation or PIN and register when it opens"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Answer the RFI or comment on the draft documents"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Line up references and partners"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Bid / no-bid when the call is published"
+   }
+  ],
+  "published": null,
+  "respond_by": null,
+  "rule_id": "pin-to-cn",
+  "signal": {
+   "date": "2026-12-01",
+   "id": "833760-2026",
+   "kind": "pin",
+   "source": "ted",
+   "title": "Kutsu markkinavuoropuheluun: HaminaKotka Satama Oy:n operatiiviset satamapalvelut",
+   "url": "https://ted.europa.eu/en/notice/-/detail/833760-2026"
+  },
+  "status": "window-open",
+  "subject": {
+   "cpv_group": "63",
+   "label": "Supporting and auxiliary transport services; travel agencies services",
+   "title": "Kutsu markkinavuoropuheluun: HaminaKotka Satama Oy:n operatiiviset satamapalvelut"
+  },
+  "value_eur": null,
+  "window": {
+   "from": "2026-12-02",
+   "to": "2027-12-01"
+  }
+ },
+ "flag_id": "pin-to-cn:833760-2026",
+ "outcome": {
+  "as_of": "2026-12-24",
+  "call": {
+   "date": "2026-12-23",
+   "id": "896448-2026",
+   "kind": "call",
+   "source": "ted",
+   "title": "Osallistumispyyntö: HaminaKotka Satama Oy:n operatiiviset satamapalvelut",
+   "url": "https://ted.europa.eu/en/notice/-/detail/896448-2026"
+  },
+  "note": "Not part of the proof: the call is public, check it at its URL.",
+  "result": "hit",
+  "status": "published"
+ },
+ "proof": {
+  "index": 1932,
+  "leaves": 2173,
+  "path": [
+   "970532be4267f23208634c99cbe58098a6123e08d741b53b93fd11baec7c8ace",
+   "85a35bd49ea35f3a879ad3a43cc7fca3fabcd8bd4da5481c67651b49e37ff81c",
+   "86ee8989f3daa720442582b93acaa5bedec9c64c24a693f6218730b5c8c806f3",
+   "642b009c6b7377d385ed720db8673bb2137b94ca0ea9158edafc5506398a9315",
+   "54c35fe88f345af3fe99f13a7f652b5123cb4b1b936251537094e6fbdc98dc37",
+   "da12596af3155ba86bb0c350e82e17cb7fd9b3a9f1a84e2d1c0aae83b7e2b31a",
+   "bb11f622ca841c049ecb1ec81eb650605a8af618ea0f45fffa9b5a2fe824b60a",
+   "c2e89e287638353aca2ae40f1ab3cb157c02e207891723f9e5e987691d83f95d",
+   "25e6976b9123b43a8a4c0087c72ba1502a3f7ae04337eae129d908081f7bd8f1",
+   "f12fd9b46f127df971cdbde85240c32d30b6255427f5e0a25fbd31707ce4599d",
+   "e81aa7adae670dc075bf64f0a17d8a5440cd23cef58cf6c2cefac07220e46712",
+   "c3473dc28d7ed7c592993667709ec0c6b8de3999e9ba9de5d1a311aff585612b"
+  ]
+ },
+ "salt": "b9926ace8e35f472e6b164751f445bab",
+ "seal": {
+  "file": "seals/2026-12-21.json",
+  "merkle_root": "1e884bf325958b1c9af97ccb54b34bed8f26bfb8faea48d8ac7c81b2c455be22",
+  "n": 14,
+  "sealed_at": "2026-12-21T04:15:04Z"
+ }
+}

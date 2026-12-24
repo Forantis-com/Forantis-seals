@@ -1,0 +1,114 @@
+{
+ "flag": {
+  "buyer": {
+   "name": "Varsinais-Suomen hyvinvointialue",
+   "nuts": "FI1C1",
+   "org_id": "3221065-1"
+  },
+  "country": "FI",
+  "created_at": "2026-12-08T14:04:14Z",
+  "expected_date": null,
+  "flag_id": "pin-to-cn:141090-2026",
+  "likely": {
+   "from": "2026-04-14",
+   "rule_record": {
+    "chance": 64.23,
+    "evidence_path": "evidence/backtest-likely-window-2026-12-08/results.json",
+    "hits": 260,
+    "lift": 4.048,
+    "median_lead_days": 84.5,
+    "n": 990,
+    "population": "Held-out: the rule's FI TED signals published 2025-26 (990), the same signals and random-date control as its original backtest; window set from the 490 hits among 1148 training signals (published 2023-24); 0 of 1000 random-date draws as good. Definition: evidence/backtest-likely-window-2026-12-08/README.md",
+    "tested_on": [
+     "FI"
+    ],
+    "window": "+46..+144 days after the PIN / market consultation"
+   },
+   "to": "2026-07-21"
+  },
+  "playbook": [
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Watch for the market consultation or PIN and register when it opens"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Answer the RFI or comment on the draft documents"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Line up references and partners"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Bid / no-bid when the call is published"
+   }
+  ],
+  "published": null,
+  "respond_by": "2026-03-19",
+  "rule_id": "pin-to-cn",
+  "signal": {
+   "date": "2026-02-27",
+   "id": "141090-2026",
+   "kind": "market-consultation",
+   "source": "ted",
+   "title": "Tietopyyntö: Laite ja reagenssit ulosteen kalprotektiinin määritykseen",
+   "url": "https://ted.europa.eu/en/notice/-/detail/141090-2026"
+  },
+  "status": "window-open",
+  "subject": {
+   "cpv_group": "33",
+   "label": "Medical equipments, pharmaceuticals and personal care products",
+   "title": "Tietopyyntö: Laite ja reagenssit ulosteen kalprotektiinin määritykseen"
+  },
+  "value_eur": null,
+  "window": {
+   "from": "2026-02-28",
+   "to": "2027-02-27"
+  }
+ },
+ "flag_id": "pin-to-cn:141090-2026",
+ "outcome": {
+  "as_of": "2026-12-24",
+  "call": {
+   "date": "2026-12-23",
+   "id": "894675-2026",
+   "kind": "call",
+   "source": "ted",
+   "title": "TP35/26EU Laite ja reagenssit ulosteen kalprotektiinin määritykseen",
+   "url": "https://ted.europa.eu/en/notice/-/detail/894675-2026"
+  },
+  "note": "Not part of the proof: the call is public, check it at its URL.",
+  "result": "hit",
+  "status": "published"
+ },
+ "proof": {
+  "index": 415,
+  "leaves": 2173,
+  "path": [
+   "ebadf33ddf8860f882dedc02c47dd6c12bc360bf6919ab5b9a7c266a35f42291",
+   "b55b235bc158c08c7d9fd8e26f5367e9d66a7c355b24fd098b46eee35839f2ea",
+   "5b17fda6d42763d9322a77f60150b4a4edcc63f6cadb23ea05c0060f0df842f2",
+   "d66828eab6bd0161ec225373619e7dfc6d079855566b59fe8268f1628f946f3b",
+   "76a65eb02b6aa7d333f9f4920d827380a8034096dd4aa249db94c2cc46f6a057",
+   "c139f7f4039843359aa4e7424d062368ffedc2695c4103bcea49c5165c47b44d",
+   "90e75abdcba8d2d45627e29023df60b237481e8f6a52fd5ec2903f9c5903e052",
+   "47ffb45c53cfcceaca27974d4beaeebee94b082a74ca2a2a7d8c22abae749b41",
+   "504f4d884b59730191f6e7b480855fe2e1c6396d2d7b4adabf3bd4d4eeeb69a2",
+   "f189678a666b276e96616e221b6e06f08eba234bc50394d25913707a0c082826",
+   "c4f377f8d3c404389a31d3e5f1cda8a191124ad13c2528fd04b1898cf2fa23b3",
+   "c3473dc28d7ed7c592993667709ec0c6b8de3999e9ba9de5d1a311aff585612b"
+  ]
+ },
+ "salt": "2525c41c7ea9f3d259814d5f71ebf1bd",
+ "seal": {
+  "file": "seals/2026-12-21.json",
+  "merkle_root": "1e884bf325958b1c9af97ccb54b34bed8f26bfb8faea48d8ac7c81b2c455be22",
+  "n": 14,
+  "sealed_at": "2026-12-21T04:15:04Z"
+ }
+}

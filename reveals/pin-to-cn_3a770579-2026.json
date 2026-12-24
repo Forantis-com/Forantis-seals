@@ -1,0 +1,114 @@
+{
+ "flag": {
+  "buyer": {
+   "name": "Tampereen kaupunki",
+   "nuts": "FI19B",
+   "org_id": "0211675-2"
+  },
+  "country": "FI",
+  "created_at": "2026-12-08T14:04:14Z",
+  "expected_date": null,
+  "flag_id": "pin-to-cn:770579-2026",
+  "likely": {
+   "from": "2026-12-21",
+   "rule_record": {
+    "chance": 64.23,
+    "evidence_path": "evidence/backtest-likely-window-2026-12-08/results.json",
+    "hits": 260,
+    "lift": 4.048,
+    "median_lead_days": 84.5,
+    "n": 990,
+    "population": "Held-out: the rule's FI TED signals published 2025-26 (990), the same signals and random-date control as its original backtest; window set from the 490 hits among 1148 training signals (published 2023-24); 0 of 1000 random-date draws as good. Definition: evidence/backtest-likely-window-2026-12-08/README.md",
+    "tested_on": [
+     "FI"
+    ],
+    "window": "+46..+144 days after the PIN / market consultation"
+   },
+   "to": "2027-03-29"
+  },
+  "playbook": [
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Watch for the market consultation or PIN and register when it opens"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Answer the RFI or comment on the draft documents"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Line up references and partners"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Bid / no-bid when the call is published"
+   }
+  ],
+  "published": null,
+  "respond_by": null,
+  "rule_id": "pin-to-cn",
+  "signal": {
+   "date": "2026-11-05",
+   "id": "770579-2026",
+   "kind": "pin",
+   "source": "ted",
+   "title": "Kuntosalilaitteet sekä niihin liittyvät huolto-, korjaus- ja asiantuntijapalvelut",
+   "url": "https://ted.europa.eu/en/notice/-/detail/770579-2026"
+  },
+  "status": "window-open",
+  "subject": {
+   "cpv_group": "37",
+   "label": "Musical instruments, sport goods, games, toys, handicraft, art materials and accessories",
+   "title": "Kuntosalilaitteet sekä niihin liittyvät huolto-, korjaus- ja asiantuntijapalvelut"
+  },
+  "value_eur": null,
+  "window": {
+   "from": "2026-11-06",
+   "to": "2027-11-05"
+  }
+ },
+ "flag_id": "pin-to-cn:770579-2026",
+ "outcome": {
+  "as_of": "2026-12-24",
+  "call": {
+   "date": "2026-12-23",
+   "id": "897443-2026",
+   "kind": "call",
+   "source": "ted",
+   "title": "Kuntosalilaitteet sekä niihin liittyvät huolto-, korjaus- ja asiantuntijapalvelut",
+   "url": "https://ted.europa.eu/en/notice/-/detail/897443-2026"
+  },
+  "note": "Not part of the proof: the call is public, check it at its URL.",
+  "result": "hit",
+  "status": "published"
+ },
+ "proof": {
+  "index": 1610,
+  "leaves": 2173,
+  "path": [
+   "7ac9390a058114f8e9619b9233614b2a0940a685e1b1a781c36874527ca1025d",
+   "cff8aeb8019224b5dfc0993ff87e8c2ad08ea20037a930fc1abfa83384717e23",
+   "5b5ab4c1a0be9a2a70cf19957127c063d97baf347db9b100f01bb51ffca0141e",
+   "e4d84c0b3b7b84eba34e1a05cadf1cb225d49e1bb8333720c8eea35070dcae2c",
+   "053b4d64f7b9c5e54ee28e087af4c71dc61af4e888bc8838c9e43c60fb801955",
+   "5194208f9a617ff83ba7e0b01d2085d32a079ef90dcfcccc50c10136011651c1",
+   "8b407caf1822e2091ed02ce27e9b9f3cb7c63b4c9ee2973bb6564e41e8bded42",
+   "53fc5e14e9125877432572f5b859fe1e8ef33daf91965d5eb8c16c059146faec",
+   "b789614dbc6a370d6f2b1a2e6ddd6050d1685d9d380150ad8ace298a62aa5ad8",
+   "f12fd9b46f127df971cdbde85240c32d30b6255427f5e0a25fbd31707ce4599d",
+   "e81aa7adae670dc075bf64f0a17d8a5440cd23cef58cf6c2cefac07220e46712",
+   "c3473dc28d7ed7c592993667709ec0c6b8de3999e9ba9de5d1a311aff585612b"
+  ]
+ },
+ "salt": "7f46b6c0933987b3942a530aff777c49",
+ "seal": {
+  "file": "seals/2026-12-21.json",
+  "merkle_root": "1e884bf325958b1c9af97ccb54b34bed8f26bfb8faea48d8ac7c81b2c455be22",
+  "n": 14,
+  "sealed_at": "2026-12-21T04:15:04Z"
+ }
+}

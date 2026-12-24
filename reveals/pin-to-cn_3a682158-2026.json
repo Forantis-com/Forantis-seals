@@ -1,0 +1,114 @@
+{
+ "flag": {
+  "buyer": {
+   "name": "Teknologian tutkimuskeskus VTT Oy",
+   "nuts": "FI1B1",
+   "org_id": "2647375-4"
+  },
+  "country": "FI",
+  "created_at": "2026-12-08T14:04:14Z",
+  "expected_date": null,
+  "flag_id": "pin-to-cn:682158-2026",
+  "likely": {
+   "from": "2026-11-20",
+   "rule_record": {
+    "chance": 64.23,
+    "evidence_path": "evidence/backtest-likely-window-2026-12-08/results.json",
+    "hits": 260,
+    "lift": 4.048,
+    "median_lead_days": 84.5,
+    "n": 990,
+    "population": "Held-out: the rule's FI TED signals published 2025-26 (990), the same signals and random-date control as its original backtest; window set from the 490 hits among 1148 training signals (published 2023-24); 0 of 1000 random-date draws as good. Definition: evidence/backtest-likely-window-2026-12-08/README.md",
+    "tested_on": [
+     "FI"
+    ],
+    "window": "+46..+144 days after the PIN / market consultation"
+   },
+   "to": "2027-02-26"
+  },
+  "playbook": [
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Watch for the market consultation or PIN and register when it opens"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Answer the RFI or comment on the draft documents"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Line up references and partners"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Bid / no-bid when the call is published"
+   }
+  ],
+  "published": null,
+  "respond_by": "2026-10-16",
+  "rule_id": "pin-to-cn",
+  "signal": {
+   "date": "2026-10-05",
+   "id": "682158-2026",
+   "kind": "market-consultation",
+   "source": "ted",
+   "title": "TIETOPYYNTÖ: AUTOMAATTIAJONEUVOJEN RAKENTAMINEN, ASENNUS JA MITTAUSJÄRJESTELYT",
+   "url": "https://ted.europa.eu/en/notice/-/detail/682158-2026"
+  },
+  "status": "window-open",
+  "subject": {
+   "cpv_group": "51",
+   "label": "Installation services (except software)",
+   "title": "TIETOPYYNTÖ: AUTOMAATTIAJONEUVOJEN RAKENTAMINEN, ASENNUS JA MITTAUSJÄRJESTELYT"
+  },
+  "value_eur": null,
+  "window": {
+   "from": "2026-10-06",
+   "to": "2027-10-05"
+  }
+ },
+ "flag_id": "pin-to-cn:682158-2026",
+ "outcome": {
+  "as_of": "2026-12-24",
+  "call": {
+   "date": "2026-12-22",
+   "id": "892205-2026",
+   "kind": "call",
+   "source": "ted",
+   "title": "Automaattiajoneuvojen rakentaminen, asennus ja mittausjärjestelyt",
+   "url": "https://ted.europa.eu/en/notice/-/detail/892205-2026"
+  },
+  "note": "Not part of the proof: the call is public, check it at its URL.",
+  "result": "hit",
+  "status": "published"
+ },
+ "proof": {
+  "index": 1338,
+  "leaves": 2173,
+  "path": [
+   "e55eb08374f2a4610f23765b8da05fa9cafb54d1c653a12fb04bbeb627f340c9",
+   "fdf1682572204396cc9129559a5099077bdf27b1633a34ee38e36a32b2908274",
+   "2595dd5fca253ce7b9ba51ba3e48ee2cc9ec3319b021c5fe889f00e92e9248f3",
+   "0b3199f6aec42871be5c50b63619c6f212d30dca5568f292f11bb81d4e7a7be8",
+   "ffc281084f94f529c05ba685b2493587e7cd08bb3a6b1ee73e6a0f9795ed9ce0",
+   "eb9b4594076f1633340d1dc5c5d236cc5d254f405f6c357340b8196f13b04bee",
+   "1417bd452b5ace74940fb8123ced616f20aea9eb21b3be71fce02b5c5423c015",
+   "31c4a3ff93e605c79ac7014714ac693531ee8a00841031a037ab16a556f2469a",
+   "7311d56f16c93c879bc319a6da1a56d5b4b97c27598d9c9728ed134725e0b9e2",
+   "bca8a1d5c9d1d4f7db675aeb9ba26a99f8bee14582cdc3ad76ccb60d2ef89294",
+   "e81aa7adae670dc075bf64f0a17d8a5440cd23cef58cf6c2cefac07220e46712",
+   "c3473dc28d7ed7c592993667709ec0c6b8de3999e9ba9de5d1a311aff585612b"
+  ]
+ },
+ "salt": "d947bb429d87d4e807bd4a89bcb03b54",
+ "seal": {
+  "file": "seals/2026-12-21.json",
+  "merkle_root": "1e884bf325958b1c9af97ccb54b34bed8f26bfb8faea48d8ac7c81b2c455be22",
+  "n": 14,
+  "sealed_at": "2026-12-21T04:15:04Z"
+ }
+}

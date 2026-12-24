@@ -1,0 +1,114 @@
+{
+ "flag": {
+  "buyer": {
+   "name": "VR-Yhtymä Oyj",
+   "nuts": "FI1B1",
+   "org_id": "1003521-5"
+  },
+  "country": "FI",
+  "created_at": "2026-12-08T14:04:14Z",
+  "expected_date": null,
+  "flag_id": "pin-to-cn:648270-2026",
+  "likely": {
+   "from": "2026-11-06",
+   "rule_record": {
+    "chance": 64.23,
+    "evidence_path": "evidence/backtest-likely-window-2026-12-08/results.json",
+    "hits": 260,
+    "lift": 4.048,
+    "median_lead_days": 84.5,
+    "n": 990,
+    "population": "Held-out: the rule's FI TED signals published 2025-26 (990), the same signals and random-date control as its original backtest; window set from the 490 hits among 1148 training signals (published 2023-24); 0 of 1000 random-date draws as good. Definition: evidence/backtest-likely-window-2026-12-08/README.md",
+    "tested_on": [
+     "FI"
+    ],
+    "window": "+46..+144 days after the PIN / market consultation"
+   },
+   "to": "2027-02-12"
+  },
+  "playbook": [
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Watch for the market consultation or PIN and register when it opens"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Answer the RFI or comment on the draft documents"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Line up references and partners"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Bid / no-bid when the call is published"
+   }
+  ],
+  "published": null,
+  "respond_by": "2026-10-05",
+  "rule_id": "pin-to-cn",
+  "signal": {
+   "date": "2026-09-21",
+   "id": "648270-2026",
+   "kind": "market-consultation",
+   "source": "ted",
+   "title": "Tietopyyntö/markkinakartoitus: VR-Yhtymä Oyj:n polttoaineiden hankinta",
+   "url": "https://ted.europa.eu/en/notice/-/detail/648270-2026"
+  },
+  "status": "window-open",
+  "subject": {
+   "cpv_group": "09",
+   "label": "Petroleum products, fuel, electricity and other sources of energy",
+   "title": "Tietopyyntö/markkinakartoitus: VR-Yhtymä Oyj:n polttoaineiden hankinta"
+  },
+  "value_eur": null,
+  "window": {
+   "from": "2026-09-22",
+   "to": "2027-09-21"
+  }
+ },
+ "flag_id": "pin-to-cn:648270-2026",
+ "outcome": {
+  "as_of": "2026-12-24",
+  "call": {
+   "date": "2026-12-24",
+   "id": "900930-2026",
+   "kind": "call",
+   "source": "ted",
+   "title": "VR-Yhtymä Oyj:n rautatiekaluston polttoaineet",
+   "url": "https://ted.europa.eu/en/notice/-/detail/900930-2026"
+  },
+  "note": "Not part of the proof: the call is public, check it at its URL.",
+  "result": "hit",
+  "status": "published"
+ },
+ "proof": {
+  "index": 1240,
+  "leaves": 2173,
+  "path": [
+   "3013cecd6c467eb29cad3ae4be8d3b1b9abe44206048c7c4397b47c03f8a1648",
+   "2dbdfd545ecf8c661fa29c8e22912fbfced9ec71800aa7fcf01d8febdb621e48",
+   "6fdd7c49c9d69b7acb105b95b299ff0a0c934181be99ce5644da5f3968bdfb81",
+   "799f053a50ec9f27655351fe928c4ddfb8083031cb68abae7ce91189a5cdc892",
+   "536ad08797785e8baf049ed4630370fde8947a1ac5dc1fb538d24de98012a84a",
+   "ca3d9ec75113040381e0aebe6e0a5f52921b80f1a6076819baea753446a8efc6",
+   "d693f9a4e2a167a08576e04d6de5f847f57587726566215e2e9917cb6f1fdf03",
+   "19722f0fe319b444201b3ff48674bbb02542ccd19d98be687c2f32bc3b604b58",
+   "ec7fadfb10d7dbacea30d31912007ab4a4d5077a36c8b19178a29d9dc42b9a44",
+   "bca8a1d5c9d1d4f7db675aeb9ba26a99f8bee14582cdc3ad76ccb60d2ef89294",
+   "e81aa7adae670dc075bf64f0a17d8a5440cd23cef58cf6c2cefac07220e46712",
+   "c3473dc28d7ed7c592993667709ec0c6b8de3999e9ba9de5d1a311aff585612b"
+  ]
+ },
+ "salt": "ae34db6ef8c8e715c23bd2089a9ec326",
+ "seal": {
+  "file": "seals/2026-12-21.json",
+  "merkle_root": "1e884bf325958b1c9af97ccb54b34bed8f26bfb8faea48d8ac7c81b2c455be22",
+  "n": 14,
+  "sealed_at": "2026-12-21T04:15:04Z"
+ }
+}

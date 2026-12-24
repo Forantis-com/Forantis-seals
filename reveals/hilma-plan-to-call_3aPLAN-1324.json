@@ -1,0 +1,98 @@
+{
+ "flag": {
+  "buyer": {
+   "name": "Tampereen Infra Oy",
+   "nuts": null,
+   "org_id": "3022425-9"
+  },
+  "country": "FI",
+  "created_at": "2026-12-08T14:04:14Z",
+  "expected_date": null,
+  "flag_id": "hilma-plan-to-call:PLAN-1324",
+  "likely": null,
+  "playbook": [
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Open the plan in Hilma and register your interest in it"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Answer the RFI or comment on the draft documents"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Line up references and partners"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Bid / no-bid when the call is published"
+   }
+  ],
+  "published": null,
+  "respond_by": null,
+  "rule_id": "hilma-plan-to-call",
+  "signal": {
+   "date": "2026-10-22",
+   "id": "PLAN-1324",
+   "kind": "plan",
+   "source": "hilma",
+   "title": "Leinolan alueurakka H26024TP",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/plan/1324"
+  },
+  "status": "window-open",
+  "subject": {
+   "cpv_group": "90",
+   "label": "Sewage, refuse, cleaning and environmental services",
+   "title": "Leinolan alueurakka H26024TP"
+  },
+  "value_eur": 2300000.0,
+  "window": {
+   "from": "2026-10-23",
+   "to": "2027-10-22"
+  }
+ },
+ "flag_id": "hilma-plan-to-call:PLAN-1324",
+ "outcome": {
+  "as_of": "2026-12-24",
+  "call": {
+   "date": "2026-12-23",
+   "id": "EF-63754",
+   "kind": "call",
+   "source": "hilma",
+   "title": "Leinolan alueurakka",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/41200/enotice/63754"
+  },
+  "note": "Not part of the proof: the call is public, check it at its URL.",
+  "result": "hit",
+  "status": "published"
+ },
+ "proof": {
+  "index": 1496,
+  "leaves": 2173,
+  "path": [
+   "450ce472d1e3c272a26981365fd16acc3124d8a4668a8866c941203b83ab44dd",
+   "5081e9f136c46a1f41a3e6f3762a0bac4ac0745e9a522d57c088e89655a0093b",
+   "982cf7877f72cb999ee6cab0af0e02c62b63de994044c55e1dbdeefe574b9d45",
+   "8a5d2583a415d8256aa70345b7a58cf905be9626373d6f66d4f3096ec8943d7e",
+   "49c993a5e44550f6572fdcb3fec8f6d81ee3621df008136e1461efdbfb35ce10",
+   "ba16a1a37cf4e44d2d21d1d4661c19e8207b8b0ec9ded2e220d63c3eb686ed3c",
+   "57c21e35aff3e643e41b35f99d7cf8c8592adacf3bed72f9570e37f10bc2bd66",
+   "f7c698544a34ba91c06d395f81981d0a0783435eba60492c635e681c312872ae",
+   "7311d56f16c93c879bc319a6da1a56d5b4b97c27598d9c9728ed134725e0b9e2",
+   "bca8a1d5c9d1d4f7db675aeb9ba26a99f8bee14582cdc3ad76ccb60d2ef89294",
+   "e81aa7adae670dc075bf64f0a17d8a5440cd23cef58cf6c2cefac07220e46712",
+   "c3473dc28d7ed7c592993667709ec0c6b8de3999e9ba9de5d1a311aff585612b"
+  ]
+ },
+ "salt": "f5ca7f0ff19dc455b86ee51dbeb2ffc0",
+ "seal": {
+  "file": "seals/2026-12-21.json",
+  "merkle_root": "1e884bf325958b1c9af97ccb54b34bed8f26bfb8faea48d8ac7c81b2c455be22",
+  "n": 14,
+  "sealed_at": "2026-12-21T04:15:04Z"
+ }
+}

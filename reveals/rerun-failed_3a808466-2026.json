@@ -1,0 +1,114 @@
+{
+ "flag": {
+  "buyer": {
+   "name": "Jyväskylän kaupunki",
+   "nuts": "FI198",
+   "org_id": "0174666-4"
+  },
+  "country": "FI",
+  "created_at": "2026-12-08T14:04:14Z",
+  "expected_date": null,
+  "flag_id": "rerun-failed:808466-2026",
+  "likely": {
+   "from": "2026-11-23",
+   "rule_record": {
+    "chance": 39.52,
+    "evidence_path": "evidence/backtest-likely-window-2026-12-08/results.json",
+    "hits": 310,
+    "lift": 7.8441,
+    "median_lead_days": 9.0,
+    "n": 1550,
+    "population": "Held-out: the rule's FI TED signals published 2025-26 (1550), the same signals and random-date control as its original backtest; window set from the 350 hits among 908 training signals (published 2023-24); 0 of 1000 random-date draws as good. Definition: evidence/backtest-likely-window-2026-12-08/README.md",
+    "tested_on": [
+     "FI"
+    ],
+    "window": "+3..+22 days after the award notice"
+   },
+   "to": "2026-12-12"
+  },
+  "playbook": [
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Set a Hilma alert on this buyer and check its procurement plan"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Request the current contract, award decision and comparison table"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Line up references and partners"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Bid / no-bid when the call is published"
+   }
+  ],
+  "published": null,
+  "respond_by": null,
+  "rule_id": "rerun-failed",
+  "signal": {
+   "date": "2026-11-20",
+   "id": "808466-2026",
+   "kind": "lot-closed-no-winner",
+   "source": "ted",
+   "title": "Lyseon peruskorjauksen 1. vaihe, sisäpuolinen purku- ja ennallistamisurakka",
+   "url": "https://ted.europa.eu/en/notice/-/detail/808466-2026"
+  },
+  "status": "window-open",
+  "subject": {
+   "cpv_group": "45",
+   "label": "Construction work",
+   "title": "Lyseon peruskorjauksen 1. vaihe, sisäpuolinen purku- ja ennallistamisurakka"
+  },
+  "value_eur": null,
+  "window": {
+   "from": "2026-11-21",
+   "to": "2027-01-19"
+  }
+ },
+ "flag_id": "rerun-failed:808466-2026",
+ "outcome": {
+  "as_of": "2026-12-24",
+  "call": {
+   "date": "2026-12-24",
+   "id": "901250-2026",
+   "kind": "call",
+   "source": "ted",
+   "title": "Jyväskylän Lyseon peruskorjauksen 1. vaihe, sisäpurku- ja ennallistamisurakka",
+   "url": "https://ted.europa.eu/en/notice/-/detail/901250-2026"
+  },
+  "note": "Not part of the proof: the call is public, check it at its URL.",
+  "result": "hit",
+  "status": "published"
+ },
+ "proof": {
+  "index": 1839,
+  "leaves": 2173,
+  "path": [
+   "7658f56be34e459838ed97b56ec7c762877108a530a86483c8eb26e167d4d6e2",
+   "8e0ab518da6543dc095185e539c9c317c158397aac5b0bca43cc4b1c20dbbb9b",
+   "18bf32e0f7ce9cadb5b16181a34791b0290ea203d69f441bcf76b888ab10e3f0",
+   "1a0691d7ae910691f7499377022c1df2f8f08d9ec8883d467c93d3688cf1613e",
+   "7e5830385d6ab2a42af1f8127c9c62cdfeebe62109179df25418bf541770afd2",
+   "bd19f41ee9f1ae5d9838914d1aa140c3adeda4145f376d379711603b9b377111",
+   "80f4402c17631f18e8607ac4618229fbf112bcb6ad8731ec4d37339a0beb7280",
+   "17e3b37498e6eb8177ccde83a139a792d6d99905260fbe99fbbeb80fc0e9cb7c",
+   "25e6976b9123b43a8a4c0087c72ba1502a3f7ae04337eae129d908081f7bd8f1",
+   "f12fd9b46f127df971cdbde85240c32d30b6255427f5e0a25fbd31707ce4599d",
+   "e81aa7adae670dc075bf64f0a17d8a5440cd23cef58cf6c2cefac07220e46712",
+   "c3473dc28d7ed7c592993667709ec0c6b8de3999e9ba9de5d1a311aff585612b"
+  ]
+ },
+ "salt": "4a0096644f83a4ab4585c4cf3a775f85",
+ "seal": {
+  "file": "seals/2026-12-21.json",
+  "merkle_root": "1e884bf325958b1c9af97ccb54b34bed8f26bfb8faea48d8ac7c81b2c455be22",
+  "n": 14,
+  "sealed_at": "2026-12-21T04:15:04Z"
+ }
+}

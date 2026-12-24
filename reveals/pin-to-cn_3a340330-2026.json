@@ -1,0 +1,114 @@
+{
+ "flag": {
+  "buyer": {
+   "name": "Hansel Oy",
+   "nuts": "FI1B1",
+   "org_id": "0988084-1"
+  },
+  "country": "FI",
+  "created_at": "2026-12-08T14:04:14Z",
+  "expected_date": null,
+  "flag_id": "pin-to-cn:340330-2026",
+  "likely": {
+   "from": "2026-07-04",
+   "rule_record": {
+    "chance": 64.23,
+    "evidence_path": "evidence/backtest-likely-window-2026-12-08/results.json",
+    "hits": 260,
+    "lift": 4.048,
+    "median_lead_days": 84.5,
+    "n": 990,
+    "population": "Held-out: the rule's FI TED signals published 2025-26 (990), the same signals and random-date control as its original backtest; window set from the 490 hits among 1148 training signals (published 2023-24); 0 of 1000 random-date draws as good. Definition: evidence/backtest-likely-window-2026-12-08/README.md",
+    "tested_on": [
+     "FI"
+    ],
+    "window": "+46..+144 days after the PIN / market consultation"
+   },
+   "to": "2026-10-10"
+  },
+  "playbook": [
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Watch for the market consultation or PIN and register when it opens"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Answer the RFI or comment on the draft documents"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Line up references and partners"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Bid / no-bid when the call is published"
+   }
+  ],
+  "published": null,
+  "respond_by": "2026-10-01",
+  "rule_id": "pin-to-cn",
+  "signal": {
+   "date": "2026-05-19",
+   "id": "340330-2026",
+   "kind": "market-consultation",
+   "source": "ted",
+   "title": "Rekrytointipalvelut 2027 (00713)",
+   "url": "https://ted.europa.eu/en/notice/-/detail/340330-2026"
+  },
+  "status": "window-open",
+  "subject": {
+   "cpv_group": "79",
+   "label": "Business services: law, marketing, consulting, recruitment, printing and security",
+   "title": "Rekrytointipalvelut 2027 (00713)"
+  },
+  "value_eur": null,
+  "window": {
+   "from": "2026-05-20",
+   "to": "2027-05-19"
+  }
+ },
+ "flag_id": "pin-to-cn:340330-2026",
+ "outcome": {
+  "as_of": "2026-12-24",
+  "call": {
+   "date": "2026-12-24",
+   "id": "901207-2026",
+   "kind": "call",
+   "source": "ted",
+   "title": "Rekrytointipalvelut 2027 (00713)",
+   "url": "https://ted.europa.eu/en/notice/-/detail/901207-2026"
+  },
+  "note": "Not part of the proof: the call is public, check it at its URL.",
+  "result": "hit",
+  "status": "published"
+ },
+ "proof": {
+  "index": 791,
+  "leaves": 2173,
+  "path": [
+   "2f9700ff83404ee8bddae3980cf6e12fb487436727b717b36bdbb3c91fbf960b",
+   "0b9f90ffec2f271ac277f59e92f8f32c81e011aaf86ed1ae7e8bdb446eb22a74",
+   "ad158d04406b139b7b9130376faadfe6060819d1c1350b06b67624465ccaa31e",
+   "7a308b50c8c07d26395353b6785c523aacbdaea2d49525d34ea47d5f9139f936",
+   "9edd5606c3bc24f4f51d7c8bd116c941221b0103fb88146168c7d8605f4236f7",
+   "8bfca89b2375c39fcdf8c66a901b265f187399a5f9f2621da238bb0ccae68661",
+   "d56b407a4f9ea60e54722aa4e8d34551c2818d1f1c566c3705ea784adb1570c8",
+   "6b75e7224550e9d91be2c1d49ec059c0979735e0c4dd473ca167b0270c989c15",
+   "d90bba195d8c9cd2e4543060e834591a50f3b3b22055d2a6f6ec1fe670f1a6db",
+   "01755219e4fe84981f91538d95a644a11e78753ae34cbf0b3b4a748225aed21b",
+   "c4f377f8d3c404389a31d3e5f1cda8a191124ad13c2528fd04b1898cf2fa23b3",
+   "c3473dc28d7ed7c592993667709ec0c6b8de3999e9ba9de5d1a311aff585612b"
+  ]
+ },
+ "salt": "b5e63d8ef021f6640968f2dcdbddcc07",
+ "seal": {
+  "file": "seals/2026-12-21.json",
+  "merkle_root": "1e884bf325958b1c9af97ccb54b34bed8f26bfb8faea48d8ac7c81b2c455be22",
+  "n": 14,
+  "sealed_at": "2026-12-21T04:15:04Z"
+ }
+}

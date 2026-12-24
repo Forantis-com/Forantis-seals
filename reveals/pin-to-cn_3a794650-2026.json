@@ -1,0 +1,114 @@
+{
+ "flag": {
+  "buyer": {
+   "name": "HSY Helsingin seudun ympäristöpalvelut -kuntayhtymä",
+   "nuts": "FI1B1",
+   "org_id": "2274241-9"
+  },
+  "country": "FI",
+  "created_at": "2026-12-08T14:04:14Z",
+  "expected_date": null,
+  "flag_id": "pin-to-cn:794650-2026",
+  "likely": {
+   "from": "2027-01-01",
+   "rule_record": {
+    "chance": 64.23,
+    "evidence_path": "evidence/backtest-likely-window-2026-12-08/results.json",
+    "hits": 260,
+    "lift": 4.048,
+    "median_lead_days": 84.5,
+    "n": 990,
+    "population": "Held-out: the rule's FI TED signals published 2025-26 (990), the same signals and random-date control as its original backtest; window set from the 490 hits among 1148 training signals (published 2023-24); 0 of 1000 random-date draws as good. Definition: evidence/backtest-likely-window-2026-12-08/README.md",
+    "tested_on": [
+     "FI"
+    ],
+    "window": "+46..+144 days after the PIN / market consultation"
+   },
+   "to": "2027-04-09"
+  },
+  "playbook": [
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Watch for the market consultation or PIN and register when it opens"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Answer the RFI or comment on the draft documents"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Line up references and partners"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Bid / no-bid when the call is published"
+   }
+  ],
+  "published": null,
+  "respond_by": "2026-11-25",
+  "rule_id": "pin-to-cn",
+  "signal": {
+   "date": "2026-11-16",
+   "id": "794650-2026",
+   "kind": "market-consultation",
+   "source": "ted",
+   "title": "TIETOPYYNTÖ: Biokierrätyksen rikkihappo 2027",
+   "url": "https://ted.europa.eu/en/notice/-/detail/794650-2026"
+  },
+  "status": "window-open",
+  "subject": {
+   "cpv_group": "24",
+   "label": "Chemical products",
+   "title": "TIETOPYYNTÖ: Biokierrätyksen rikkihappo 2027"
+  },
+  "value_eur": null,
+  "window": {
+   "from": "2026-11-17",
+   "to": "2027-11-16"
+  }
+ },
+ "flag_id": "pin-to-cn:794650-2026",
+ "outcome": {
+  "as_of": "2026-12-24",
+  "call": {
+   "date": "2026-12-23",
+   "id": "898680-2026",
+   "kind": "call",
+   "source": "ted",
+   "title": "Biokierrätyksen rikkihappo 2027",
+   "url": "https://ted.europa.eu/en/notice/-/detail/898680-2026"
+  },
+  "note": "Not part of the proof: the call is public, check it at its URL.",
+  "result": "hit",
+  "status": "published"
+ },
+ "proof": {
+  "index": 1698,
+  "leaves": 2173,
+  "path": [
+   "38b237f0723abe9a51475d56e99b1394007ead60ac74ba350fa13d28e455832a",
+   "13e70580c82afc5f65ec1b9cef93ce924bc06b2ec22d55260f8216949288e0b0",
+   "671faa15b7857e6a0a2faee30170556464381374fd115fa8cecf7ffc458b3d4e",
+   "31c3c923dc56a1f554607197cc392a235589cd772538e81657ada3d931c9d59e",
+   "251af454dc206c3ac138faedb81906407d5d643cb7c42b1924b3cbd8e508c362",
+   "6f91f008acb66fb9032531fe0319392d1037c3d1c42809ee353565b93be03dbf",
+   "44f55178c76b80a3a86e8e9f68a1148cba2e60e0964e1b7c3052cf0378f9f66e",
+   "0f6bc23aa3360184c7e966dd409394b9bd36c4c36a1d4cc931762516b1872c00",
+   "b789614dbc6a370d6f2b1a2e6ddd6050d1685d9d380150ad8ace298a62aa5ad8",
+   "f12fd9b46f127df971cdbde85240c32d30b6255427f5e0a25fbd31707ce4599d",
+   "e81aa7adae670dc075bf64f0a17d8a5440cd23cef58cf6c2cefac07220e46712",
+   "c3473dc28d7ed7c592993667709ec0c6b8de3999e9ba9de5d1a311aff585612b"
+  ]
+ },
+ "salt": "0b40aab5e12650c554706d22538ea67d",
+ "seal": {
+  "file": "seals/2026-12-21.json",
+  "merkle_root": "1e884bf325958b1c9af97ccb54b34bed8f26bfb8faea48d8ac7c81b2c455be22",
+  "n": 14,
+  "sealed_at": "2026-12-21T04:15:04Z"
+ }
+}

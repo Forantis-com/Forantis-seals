@@ -1,0 +1,107 @@
+{
+ "flag": {
+  "buyer": {
+   "name": "Väylävirasto",
+   "nuts": "FI1C1",
+   "org_id": "1010547-1"
+  },
+  "country": "FI",
+  "created_at": "2026-12-08T14:04:14Z",
+  "expected_date": null,
+  "flag_id": "pin-to-cn:855906-2025",
+  "likely": {
+   "from": "2026-02-07",
+   "rule_record": {
+    "chance": 64.23,
+    "evidence_path": "evidence/backtest-likely-window-2026-12-08/results.json",
+    "hits": 260,
+    "lift": 4.048,
+    "median_lead_days": 84.5,
+    "n": 990,
+    "population": "Held-out: the rule's FI TED signals published 2025-26 (990), the same signals and random-date control as its original backtest; window set from the 490 hits among 1148 training signals (published 2023-24); 0 of 1000 random-date draws as good. Definition: evidence/backtest-likely-window-2026-12-08/README.md",
+    "tested_on": [
+     "FI"
+    ],
+    "window": "+46..+144 days after the PIN / market consultation"
+   },
+   "to": "2026-05-16"
+  },
+  "playbook": [
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Watch for the market consultation or PIN and register when it opens"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Answer the RFI or comment on the draft documents"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Line up references and partners"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Bid / no-bid when the call is published"
+   }
+  ],
+  "published": null,
+  "respond_by": null,
+  "rule_id": "pin-to-cn",
+  "signal": {
+   "date": "2025-12-23",
+   "id": "855906-2025",
+   "kind": "pin",
+   "source": "ted",
+   "title": "Turun uuden satamaradan (SARA) rakentaminen markkinavuoropuhelu",
+   "url": "https://ted.europa.eu/en/notice/-/detail/855906-2025"
+  },
+  "status": "window-open",
+  "subject": {
+   "cpv_group": "45",
+   "label": "Construction work",
+   "title": "Turun uuden satamaradan (SARA) rakentaminen markkinavuoropuhelu"
+  },
+  "value_eur": null,
+  "window": {
+   "from": "2025-12-24",
+   "to": "2026-12-23"
+  }
+ },
+ "flag_id": "pin-to-cn:855906-2025",
+ "outcome": {
+  "as_of": "2026-12-24",
+  "call": null,
+  "note": "Not part of the proof: the call is public, check it at its URL.",
+  "result": "miss",
+  "status": "window-passed"
+ },
+ "proof": {
+  "index": 124,
+  "leaves": 2173,
+  "path": [
+   "3b0d1daeb03eec140b3cc97cd235babfa83e6a4de221d331fea8685fadabd078",
+   "0745f424c1635ef7fd6229eb0b97991f2f0c87da356e78c55bf971d9abc0e4ea",
+   "e0e63e45f635bb20d4217894bed73cb3c26eb5acde11db62250bd533f498d1a6",
+   "78c3c5a713356c4c8d90ca5d09d6c9c8286a0c72ce702754e2d6998cc1676c79",
+   "54e6078bee8c8ff6c107656608d38068c788656362c89bde09326ee1cee7a3f5",
+   "7cc74cc28bed5848e9e7fbc2b4deeb6c1fbd793ed2175cc46764c67123224b4d",
+   "49c5d3dd32c3a31aa13abf6274949e19c94bc1d6146e48c9036a2625f9a47f81",
+   "4c93c07040f9d1a7e105a7f9c7653eb26369ef97b473c6c99806adffee94cf45",
+   "6b6479eb54194934cea131dc118b407bfed1d849ef095c07564d6e0c86886c6f",
+   "f189678a666b276e96616e221b6e06f08eba234bc50394d25913707a0c082826",
+   "c4f377f8d3c404389a31d3e5f1cda8a191124ad13c2528fd04b1898cf2fa23b3",
+   "c3473dc28d7ed7c592993667709ec0c6b8de3999e9ba9de5d1a311aff585612b"
+  ]
+ },
+ "salt": "83075381fe46bf87b563f74b7f851c6a",
+ "seal": {
+  "file": "seals/2026-12-21.json",
+  "merkle_root": "1e884bf325958b1c9af97ccb54b34bed8f26bfb8faea48d8ac7c81b2c455be22",
+  "n": 14,
+  "sealed_at": "2026-12-21T04:15:04Z"
+ }
+}

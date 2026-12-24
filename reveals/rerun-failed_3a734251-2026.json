@@ -1,0 +1,107 @@
+{
+ "flag": {
+  "buyer": {
+   "name": "Väylävirasto",
+   "nuts": "FI1B1",
+   "org_id": "1010547-1"
+  },
+  "country": "FI",
+  "created_at": "2026-12-08T14:04:14Z",
+  "expected_date": null,
+  "flag_id": "rerun-failed:734251-2026",
+  "likely": {
+   "from": "2026-10-26",
+   "rule_record": {
+    "chance": 39.52,
+    "evidence_path": "evidence/backtest-likely-window-2026-12-08/results.json",
+    "hits": 310,
+    "lift": 7.8441,
+    "median_lead_days": 9.0,
+    "n": 1550,
+    "population": "Held-out: the rule's FI TED signals published 2025-26 (1550), the same signals and random-date control as its original backtest; window set from the 350 hits among 908 training signals (published 2023-24); 0 of 1000 random-date draws as good. Definition: evidence/backtest-likely-window-2026-12-08/README.md",
+    "tested_on": [
+     "FI"
+    ],
+    "window": "+3..+22 days after the award notice"
+   },
+   "to": "2026-11-14"
+  },
+  "playbook": [
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Set a Hilma alert on this buyer and check its procurement plan"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Request the current contract, award decision and comparison table"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Line up references and partners"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Bid / no-bid when the call is published"
+   }
+  ],
+  "published": null,
+  "respond_by": null,
+  "rule_id": "rerun-failed",
+  "signal": {
+   "date": "2026-10-23",
+   "id": "734251-2026",
+   "kind": "lot-closed-no-winner",
+   "source": "ted",
+   "title": "Keskeytysilmoitus, Uusiomateriaaliarviointi 2027-2029 (optiot 2030 ja 2031)",
+   "url": "https://ted.europa.eu/en/notice/-/detail/734251-2026"
+  },
+  "status": "window-open",
+  "subject": {
+   "cpv_group": "71",
+   "label": "Architectural, construction, engineering and inspection services",
+   "title": "Keskeytysilmoitus, Uusiomateriaaliarviointi 2027-2029 (optiot 2030 ja 2031)"
+  },
+  "value_eur": null,
+  "window": {
+   "from": "2026-10-24",
+   "to": "2026-12-22"
+  }
+ },
+ "flag_id": "rerun-failed:734251-2026",
+ "outcome": {
+  "as_of": "2026-12-24",
+  "call": null,
+  "note": "Not part of the proof: the call is public, check it at its URL.",
+  "result": "miss",
+  "status": "window-passed"
+ },
+ "proof": {
+  "index": 1520,
+  "leaves": 2173,
+  "path": [
+   "f491e14ea905c80abbfe14f54fc4327ed8cb36df467055880f984cf3b67117df",
+   "c3c73656a594293ddea74c7d864a963c8b3aef44bd499ecae1477cbab1a91879",
+   "2c846ed9b4d55975c292cc28cd60f6bbf9fa70d868db59360cf16824c632717f",
+   "d07bb2aec22cf39333ded3e013c631a296e9c324a75dcb129ca57db23f52c4ad",
+   "37604bc62bf5972a8032f559b16b0725540cf2f007ea4ed25b84873330674f45",
+   "dee4eabe21b1aadb4cd2ccc6a0873aed78f3e9f95cb28699c37bd804cfd74153",
+   "57c21e35aff3e643e41b35f99d7cf8c8592adacf3bed72f9570e37f10bc2bd66",
+   "f7c698544a34ba91c06d395f81981d0a0783435eba60492c635e681c312872ae",
+   "7311d56f16c93c879bc319a6da1a56d5b4b97c27598d9c9728ed134725e0b9e2",
+   "bca8a1d5c9d1d4f7db675aeb9ba26a99f8bee14582cdc3ad76ccb60d2ef89294",
+   "e81aa7adae670dc075bf64f0a17d8a5440cd23cef58cf6c2cefac07220e46712",
+   "c3473dc28d7ed7c592993667709ec0c6b8de3999e9ba9de5d1a311aff585612b"
+  ]
+ },
+ "salt": "be8894fa4a3216a5414452eae6be21dd",
+ "seal": {
+  "file": "seals/2026-12-21.json",
+  "merkle_root": "1e884bf325958b1c9af97ccb54b34bed8f26bfb8faea48d8ac7c81b2c455be22",
+  "n": 14,
+  "sealed_at": "2026-12-21T04:15:04Z"
+ }
+}

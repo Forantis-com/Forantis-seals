@@ -1,0 +1,91 @@
+{
+ "flag": {
+  "buyer": {
+   "name": "Pirkanmaan hyvinvointialue",
+   "nuts": "FI19B",
+   "org_id": "3221308-6"
+  },
+  "country": "FI",
+  "created_at": "2026-12-08T14:04:14Z",
+  "expected_date": null,
+  "flag_id": "miner-rerun:EF-59961",
+  "likely": null,
+  "playbook": [
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Set a Hilma alert on this buyer and check its procurement plan"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Request the current contract, award decision and comparison table"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Line up references and partners"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Bid / no-bid when the call is published"
+   }
+  ],
+  "published": null,
+  "respond_by": null,
+  "rule_id": "miner-rerun",
+  "signal": {
+   "date": "2026-10-22",
+   "id": "EF-59961",
+   "kind": "cancellation",
+   "source": "hilma",
+   "title": "KESKEYTETTY: Ruoveden pelastus- ja ensihoitoaseman hankinta vuokramallilla",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/38124/enotice/59961"
+  },
+  "status": "window-open",
+  "subject": {
+   "cpv_group": "45",
+   "label": "Construction work",
+   "title": "KESKEYTETTY: Ruoveden pelastus- ja ensihoitoaseman hankinta vuokramallilla"
+  },
+  "value_eur": null,
+  "window": {
+   "from": "2026-10-23",
+   "to": "2026-12-21"
+  }
+ },
+ "flag_id": "miner-rerun:EF-59961",
+ "outcome": {
+  "as_of": "2026-12-24",
+  "call": null,
+  "note": "Not part of the proof: the call is public, check it at its URL.",
+  "result": "miss",
+  "status": "window-passed"
+ },
+ "proof": {
+  "index": 1499,
+  "leaves": 2173,
+  "path": [
+   "e7f9ac6905bddf17b681aa8c3348182fc8dbd495cdabc176179b33b1505c94d2",
+   "ed1b0b924836e71b007d4b1db6010f4b2c7bdee31b7d7a422a4bde3aaf40da23",
+   "982cf7877f72cb999ee6cab0af0e02c62b63de994044c55e1dbdeefe574b9d45",
+   "8a5d2583a415d8256aa70345b7a58cf905be9626373d6f66d4f3096ec8943d7e",
+   "49c993a5e44550f6572fdcb3fec8f6d81ee3621df008136e1461efdbfb35ce10",
+   "ba16a1a37cf4e44d2d21d1d4661c19e8207b8b0ec9ded2e220d63c3eb686ed3c",
+   "57c21e35aff3e643e41b35f99d7cf8c8592adacf3bed72f9570e37f10bc2bd66",
+   "f7c698544a34ba91c06d395f81981d0a0783435eba60492c635e681c312872ae",
+   "7311d56f16c93c879bc319a6da1a56d5b4b97c27598d9c9728ed134725e0b9e2",
+   "bca8a1d5c9d1d4f7db675aeb9ba26a99f8bee14582cdc3ad76ccb60d2ef89294",
+   "e81aa7adae670dc075bf64f0a17d8a5440cd23cef58cf6c2cefac07220e46712",
+   "c3473dc28d7ed7c592993667709ec0c6b8de3999e9ba9de5d1a311aff585612b"
+  ]
+ },
+ "salt": "f6529615b42b0c0efe3b8ce2645dd1b8",
+ "seal": {
+  "file": "seals/2026-12-21.json",
+  "merkle_root": "1e884bf325958b1c9af97ccb54b34bed8f26bfb8faea48d8ac7c81b2c455be22",
+  "n": 14,
+  "sealed_at": "2026-12-21T04:15:04Z"
+ }
+}
