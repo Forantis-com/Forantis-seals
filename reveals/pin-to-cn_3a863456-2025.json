@@ -1,0 +1,107 @@
+{
+ "flag": {
+  "buyer": {
+   "name": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+   "nuts": "FI1B1",
+   "org_id": "0201256-6"
+  },
+  "country": "FI",
+  "created_at": "2026-12-08T14:04:14Z",
+  "expected_date": null,
+  "flag_id": "pin-to-cn:863456-2025",
+  "likely": {
+   "from": "2026-02-08",
+   "rule_record": {
+    "chance": 64.23,
+    "evidence_path": "evidence/backtest-likely-window-2026-12-08/results.json",
+    "hits": 260,
+    "lift": 4.048,
+    "median_lead_days": 84.5,
+    "n": 990,
+    "population": "Held-out: the rule's FI TED signals published 2025-26 (990), the same signals and random-date control as its original backtest; window set from the 490 hits among 1148 training signals (published 2023-24); 0 of 1000 random-date draws as good. Definition: evidence/backtest-likely-window-2026-12-08/README.md",
+    "tested_on": [
+     "FI"
+    ],
+    "window": "+46..+144 days after the PIN / market consultation"
+   },
+   "to": "2026-05-17"
+  },
+  "playbook": [
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Watch for the market consultation or PIN and register when it opens"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Answer the RFI or comment on the draft documents"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Line up references and partners"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Bid / no-bid when the call is published"
+   }
+  ],
+  "published": null,
+  "respond_by": "2026-01-31",
+  "rule_id": "pin-to-cn",
+  "signal": {
+   "date": "2025-12-24",
+   "id": "863456-2025",
+   "kind": "market-consultation",
+   "source": "ted",
+   "title": "TIETOPYYNTÖ: Asuntojen korjaus- ja muutostyöt",
+   "url": "https://ted.europa.eu/en/notice/-/detail/863456-2025"
+  },
+  "status": "window-open",
+  "subject": {
+   "cpv_group": "45",
+   "label": "Construction work",
+   "title": "TIETOPYYNTÖ: Asuntojen korjaus- ja muutostyöt"
+  },
+  "value_eur": null,
+  "window": {
+   "from": "2025-12-25",
+   "to": "2026-12-24"
+  }
+ },
+ "flag_id": "pin-to-cn:863456-2025",
+ "outcome": {
+  "as_of": "2026-12-25",
+  "call": null,
+  "note": "Not part of the proof: the call is public, check it at its URL.",
+  "result": "miss",
+  "status": "window-passed"
+ },
+ "proof": {
+  "index": 132,
+  "leaves": 2173,
+  "path": [
+   "0dc9e6bd6314633c3b5ef1d153526981cfacaee3be2c1cd4ad39d559ce8704bd",
+   "824e00f2f6cccac4dd2f6008af753b7f8852c8ff25859429856e174a947d1ae4",
+   "633191424d94244289cdc1cfbaecf1781035fe3c415590db711b1a867ef42594",
+   "e638604d9488223270f6bfd29b984eeaf6881071534f9a20d4da2cf6f8161ed3",
+   "14ef8a80e6035cb090da930fb791a9f8ce1b949e8d0d2a2497ea03edb1c5da09",
+   "759e181255be40b6685f7ebcfb96fca9937f473e139d135473375096e5402633",
+   "181139bd1687a8735ea23c9859cf865459070c663158bfa04d6a2f464a3dd799",
+   "b8ae9b129b29a208087fc245d500bf4f0b6f85d01811f652680e164495a33e66",
+   "6b6479eb54194934cea131dc118b407bfed1d849ef095c07564d6e0c86886c6f",
+   "f189678a666b276e96616e221b6e06f08eba234bc50394d25913707a0c082826",
+   "c4f377f8d3c404389a31d3e5f1cda8a191124ad13c2528fd04b1898cf2fa23b3",
+   "c3473dc28d7ed7c592993667709ec0c6b8de3999e9ba9de5d1a311aff585612b"
+  ]
+ },
+ "salt": "0480947afafa95bd2ef7e311a785c762",
+ "seal": {
+  "file": "seals/2026-12-21.json",
+  "merkle_root": "1e884bf325958b1c9af97ccb54b34bed8f26bfb8faea48d8ac7c81b2c455be22",
+  "n": 14,
+  "sealed_at": "2026-12-21T04:15:04Z"
+ }
+}

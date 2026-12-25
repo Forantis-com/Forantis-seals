@@ -73,7 +73,7 @@
  },
  "flag_id": "rerun-failed:736255-2026",
  "outcome": {
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "call": null,
   "note": "Not part of the proof: the call is public, check it at its URL.",
   "result": "miss",
