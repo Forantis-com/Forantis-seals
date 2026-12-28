@@ -1,0 +1,91 @@
+{
+ "flag": {
+  "buyer": {
+   "name": "Outokummun kaupunki",
+   "nuts": "FI1DC",
+   "org_id": "0207604-1"
+  },
+  "country": "FI",
+  "created_at": "2026-12-08T14:04:14Z",
+  "expected_date": null,
+  "flag_id": "miner-rerun:EF-59518",
+  "likely": null,
+  "playbook": [
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Set a Hilma alert on this buyer and check its procurement plan"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Request the current contract, award decision and comparison table"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Line up references and partners"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Bid / no-bid when the call is published"
+   }
+  ],
+  "published": null,
+  "respond_by": null,
+  "rule_id": "miner-rerun",
+  "signal": {
+   "date": "2026-10-28",
+   "id": "EF-59518",
+   "kind": "cancellation",
+   "source": "hilma",
+   "title": "KESKEYTYSILMOITUS Latukoneen hankinta",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/35727/enotice/59518"
+  },
+  "status": "window-open",
+  "subject": {
+   "cpv_group": "34",
+   "label": "Transport equipment and auxiliary products to transportation",
+   "title": "KESKEYTYSILMOITUS Latukoneen hankinta"
+  },
+  "value_eur": 200000.0,
+  "window": {
+   "from": "2026-10-29",
+   "to": "2026-12-27"
+  }
+ },
+ "flag_id": "miner-rerun:EF-59518",
+ "outcome": {
+  "as_of": "2026-12-28",
+  "call": null,
+  "note": "Not part of the proof: the call is public, check it at its URL.",
+  "result": "miss",
+  "status": "window-passed"
+ },
+ "proof": {
+  "index": 1550,
+  "leaves": 2173,
+  "path": [
+   "029381c47ec4c16c961598b0693c96a731784ed0a434647c10c7e16e6f09431e",
+   "fce887c9dd9e961b9c7577b6bdbd2c312a868506efcf76745bd11b144650fb99",
+   "63126ae86054a0ee69ab94ac9b02fb9b4a60eba882ec06be966376baea846200",
+   "c999f79602a5a5599404a599b94e85b5f7d801d06d0ca8654db68d417caa2457",
+   "fb98fe61cf55b7252f6b49b8ed4f705ee328c38e2e23cca2785f8ca4bb0a74cb",
+   "b2d3947feea481c6b06df8e61291907ececc68a250968b9733802da1b071cb00",
+   "1e736f92842fde9113ddca4e99f7c8d6c59ee893116aae6abc7628d7fe58e40a",
+   "53fc5e14e9125877432572f5b859fe1e8ef33daf91965d5eb8c16c059146faec",
+   "b789614dbc6a370d6f2b1a2e6ddd6050d1685d9d380150ad8ace298a62aa5ad8",
+   "f12fd9b46f127df971cdbde85240c32d30b6255427f5e0a25fbd31707ce4599d",
+   "e81aa7adae670dc075bf64f0a17d8a5440cd23cef58cf6c2cefac07220e46712",
+   "c3473dc28d7ed7c592993667709ec0c6b8de3999e9ba9de5d1a311aff585612b"
+  ]
+ },
+ "salt": "e125e843c1c0ce0ef588ad657dd124ab",
+ "seal": {
+  "file": "seals/2026-12-21.json",
+  "merkle_root": "1e884bf325958b1c9af97ccb54b34bed8f26bfb8faea48d8ac7c81b2c455be22",
+  "n": 14,
+  "sealed_at": "2026-12-21T04:15:04Z"
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "flag": {
+  "buyer": {
+   "name": "Yleisradio Oy",
+   "nuts": "FI1B1",
+   "org_id": "0215438-8"
+  },
+  "country": "FI",
+  "created_at": "2026-12-08T14:04:14Z",
+  "expected_date": null,
+  "flag_id": "rerun-failed:745905-2026",
+  "likely": {
+   "from": "2026-10-31",
+   "rule_record": {
+    "chance": 39.52,
+    "evidence_path": "evidence/backtest-likely-window-2026-12-08/results.json",
+    "hits": 310,
+    "lift": 7.8441,
+    "median_lead_days": 9.0,
+    "n": 1550,
+    "population": "Held-out: the rule's FI TED signals published 2025-26 (1550), the same signals and random-date control as its original backtest; window set from the 350 hits among 908 training signals (published 2023-24); 0 of 1000 random-date draws as good. Definition: evidence/backtest-likely-window-2026-12-08/README.md",
+    "tested_on": [
+     "FI"
+    ],
+    "window": "+3..+22 days after the award notice"
+   },
+   "to": "2026-11-19"
+  },
+  "playbook": [
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Set a Hilma alert on this buyer and check its procurement plan"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Request the current contract, award decision and comparison table"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Line up references and partners"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Bid / no-bid when the call is published"
+   }
+  ],
+  "published": null,
+  "respond_by": null,
+  "rule_id": "rerun-failed",
+  "signal": {
+   "date": "2026-10-28",
+   "id": "745905-2026",
+   "kind": "lot-closed-no-winner",
+   "source": "ted",
+   "title": "Paketti- ja rahtikuljetuspalvelut sekä tullauspalvelut",
+   "url": "https://ted.europa.eu/en/notice/-/detail/745905-2026"
+  },
+  "status": "window-open",
+  "subject": {
+   "cpv_group": "60",
+   "label": "Transport services (excl. Waste transport)",
+   "title": "Paketti- ja rahtikuljetuspalvelut sekä tullauspalvelut"
+  },
+  "value_eur": null,
+  "window": {
+   "from": "2026-10-29",
+   "to": "2026-12-27"
+  }
+ },
+ "flag_id": "rerun-failed:745905-2026",
+ "outcome": {
+  "as_of": "2026-12-28",
+  "call": null,
+  "note": "Not part of the proof: the call is public, check it at its URL.",
+  "result": "miss",
+  "status": "window-passed"
+ },
+ "proof": {
+  "index": 1561,
+  "leaves": 2173,
+  "path": [
+   "d02146a0d1ad68b33d304a6a1b840ab6c4c789035f21064ce2a95b5f325ad830",
+   "b49c0fdf0c350b03cd028fc4c93e5e955650475a144dd7be180d1e824f517bbf",
+   "3f30b0601917c9aa63aaf26048c4205848162ede0cc383471ee665ede53fdf41",
+   "bf63c0e5008127928c725174afa9e68c91bf49a770fe1854441be493d743d153",
+   "66c07ff4935b9f0e6ce46a4ebac0097463997c6b0b3c37009765414dd70cd0c6",
+   "b2d3947feea481c6b06df8e61291907ececc68a250968b9733802da1b071cb00",
+   "1e736f92842fde9113ddca4e99f7c8d6c59ee893116aae6abc7628d7fe58e40a",
+   "53fc5e14e9125877432572f5b859fe1e8ef33daf91965d5eb8c16c059146faec",
+   "b789614dbc6a370d6f2b1a2e6ddd6050d1685d9d380150ad8ace298a62aa5ad8",
+   "f12fd9b46f127df971cdbde85240c32d30b6255427f5e0a25fbd31707ce4599d",
+   "e81aa7adae670dc075bf64f0a17d8a5440cd23cef58cf6c2cefac07220e46712",
+   "c3473dc28d7ed7c592993667709ec0c6b8de3999e9ba9de5d1a311aff585612b"
+  ]
+ },
+ "salt": "790bc329c186be36f81cd6ab154ce511",
+ "seal": {
+  "file": "seals/2026-12-21.json",
+  "merkle_root": "1e884bf325958b1c9af97ccb54b34bed8f26bfb8faea48d8ac7c81b2c455be22",
+  "n": 14,
+  "sealed_at": "2026-12-21T04:15:04Z"
+ }
+}

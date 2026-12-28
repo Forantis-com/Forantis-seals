@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-27",
+ "as_of": "2026-12-28",
  "seals": [
   {
    "n": 1,
@@ -254,19 +254,32 @@
    "sealed_at": "2026-12-27T04:15:00Z",
    "version": 2,
    "chain": "3603c6cde6dbb62aba8f70c4fd4ce89a44e71cd551070fcc5f7783c9e1ce937e",
+   "ots": "bitcoin",
+   "ots_calendars": 4,
+   "bitcoin_block": 981793,
+   "tsa": "stamped",
+   "tsa_time": "2026-12-27T04:18:30Z",
+   "tsa_by": "freetsa"
+  },
+  {
+   "n": 21,
+   "file": "seals/2026-12-28.json",
+   "sealed_at": "2026-12-28T04:15:04Z",
+   "version": 2,
+   "chain": "d656c10f3c45c00477bfa96287bfefd2384f5373c744a0194155dd9ac334edb3",
    "ots": "submitted",
    "ots_calendars": 4,
    "bitcoin_block": null,
    "tsa": "stamped",
-   "tsa_time": "2026-12-27T04:18:30Z",
+   "tsa_time": "2026-12-28T04:18:38Z",
    "tsa_by": "freetsa"
   }
  ],
  "reveals": {
-  "hits": 16,
-  "misses": 23,
+  "hits": 17,
+  "misses": 26,
   "past_when_first_sealed": 702,
-  "still_forward": 1472
+  "still_forward": 1468
  },
  "rule": "A flag is revealed when its call is published or its window has passed, hits and misses alike; flags still ahead are never written here."
 }

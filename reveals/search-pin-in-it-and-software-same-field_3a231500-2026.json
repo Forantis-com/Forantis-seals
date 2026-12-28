@@ -1,0 +1,119 @@
+{
+ "flag": {
+  "buyer": {
+   "name": "HUS-yhtymä",
+   "nuts": "FI1B1",
+   "org_id": "1567535-0"
+  },
+  "country": "FI",
+  "created_at": "2026-12-08T14:04:14Z",
+  "expected_date": null,
+  "flag_id": "search-pin-in-it-and-software-same-field:231500-2026",
+  "likely": {
+   "from": "2026-07-24",
+   "rule_record": {
+    "chance": 11.25,
+    "evidence_path": "evidence/backtest-likely-window-2026-12-08/results.json",
+    "hits": 29,
+    "lift": 2.5778,
+    "median_lead_days": 170,
+    "n": 189,
+    "population": "Held-out: the rule's FI TED signals published 2025-26 (189), the same signals and random-date control as its original backtest; window set from the 90 hits among 296 training signals (published 2023-24); 0 of 1000 random-date draws as good. Definition: evidence/backtest-likely-window-2026-12-08/README.md",
+    "tested_on": [
+     "FI"
+    ],
+    "window": "+112..+205 days after the PIN"
+   },
+   "to": "2026-10-25"
+  },
+  "playbook": [
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Set a Hilma alert on this buyer and check its procurement plan"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Watch for the market consultation or PIN and register when it opens"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Answer the RFI or comment on the draft documents"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Line up references and partners"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Bid / no-bid when the call is published"
+   }
+  ],
+  "published": null,
+  "respond_by": null,
+  "rule_id": "search-pin-in-it-and-software-same-field",
+  "signal": {
+   "date": "2026-04-03",
+   "id": "231500-2026",
+   "kind": "pin",
+   "source": "ted",
+   "title": "Tietopyyntö: Tietoturvallisuuden valvonta- ja hallintapalvelu (CSOC)",
+   "url": "https://ted.europa.eu/en/notice/-/detail/231500-2026"
+  },
+  "status": "window-open",
+  "subject": {
+   "cpv_group": "72",
+   "label": "IT services: consulting, software development, Internet and support",
+   "title": "Tietopyyntö: Tietoturvallisuuden valvonta- ja hallintapalvelu (CSOC)"
+  },
+  "value_eur": null,
+  "window": {
+   "from": "2026-06-02",
+   "to": "2027-04-03"
+  }
+ },
+ "flag_id": "search-pin-in-it-and-software-same-field:231500-2026",
+ "outcome": {
+  "as_of": "2026-12-28",
+  "call": {
+   "date": "2026-12-28",
+   "id": "904616-2026",
+   "kind": "call",
+   "source": "ted",
+   "title": "OSALLISTUMISPYYNTÖ: Operatiivisen tietoturvallisuuden valvonta- ja reagointipalvelu (CSOC)",
+   "url": "https://ted.europa.eu/en/notice/-/detail/904616-2026"
+  },
+  "note": "Not part of the proof: the call is public, check it at its URL.",
+  "result": "hit",
+  "status": "published"
+ },
+ "proof": {
+  "index": 842,
+  "leaves": 2173,
+  "path": [
+   "e671649009170d71f3c3a76974129b9d7b44003b142af966d97917c8377baaa5",
+   "71102bf73eddedde6edcd5f42108cfc66f5512dfc026ba1e45d9a8eba2085814",
+   "02dee9d23e9568ee6161f3499344bdd2c08ccd64fb8472ac1d7e70258f647f4a",
+   "3bb321eb8ce05005def9c3cd9ae10381d9218cfe88b7cf290003215d590cec98",
+   "4c04ab63a141193cf25b76893a868fc505a6a515277f57a04a71bc182dc1cdbd",
+   "85bc0f7e88c6dc8050b2c8d13a30f65fbdcd84e48d971cc0284e9956534d63f4",
+   "399d68201c32aec177abddeafa1e9ccbcb9d0055369feb76ebdcb2b2b17d3c05",
+   "6b75e7224550e9d91be2c1d49ec059c0979735e0c4dd473ca167b0270c989c15",
+   "d90bba195d8c9cd2e4543060e834591a50f3b3b22055d2a6f6ec1fe670f1a6db",
+   "01755219e4fe84981f91538d95a644a11e78753ae34cbf0b3b4a748225aed21b",
+   "c4f377f8d3c404389a31d3e5f1cda8a191124ad13c2528fd04b1898cf2fa23b3",
+   "c3473dc28d7ed7c592993667709ec0c6b8de3999e9ba9de5d1a311aff585612b"
+  ]
+ },
+ "salt": "cb9c4d145c5f08a6e1589d84212c2aff",
+ "seal": {
+  "file": "seals/2026-12-21.json",
+  "merkle_root": "1e884bf325958b1c9af97ccb54b34bed8f26bfb8faea48d8ac7c81b2c455be22",
+  "n": 14,
+  "sealed_at": "2026-12-21T04:15:04Z"
+ }
+}
