@@ -1,0 +1,110 @@
+{
+ "flag": {
+  "buyer": {
+   "name": "Valtion tieto- ja viestintätekniikkakeskus Valtori",
+   "nuts": "FI198",
+   "org_id": "2574261-7"
+  },
+  "country": "FI",
+  "created_at": "2026-12-29T04:15:01Z",
+  "expected_date": null,
+  "flag_id": "rerun-failed:905655-2026",
+  "likely": {
+   "from": "2027-01-01",
+   "rule_record": {
+    "chance": 39.52,
+    "evidence_path": "evidence/backtest-likely-window-2026-12-08/results.json",
+    "hits": 310,
+    "lift": 7.8441,
+    "median_lead_days": 9.0,
+    "n": 1550,
+    "population": "Held-out: the rule's FI TED signals published 2025-26 (1550), the same signals and random-date control as its original backtest; window set from the 350 hits among 908 training signals (published 2023-24); 0 of 1000 random-date draws as good. Definition: evidence/backtest-likely-window-2026-12-08/README.md",
+    "tested_on": [
+     "FI"
+    ],
+    "window": "+3..+22 days after the award notice"
+   },
+   "to": "2027-01-20"
+  },
+  "playbook": [
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Set a Hilma alert on this buyer and check its procurement plan"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Request the current contract, award decision and comparison table"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Line up references and partners"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Bid / no-bid when the call is published"
+   }
+  ],
+  "published": null,
+  "respond_by": null,
+  "rule_id": "rerun-failed",
+  "signal": {
+   "date": "2026-12-29",
+   "id": "905655-2026",
+   "kind": "lot-closed-no-winner",
+   "source": "ted",
+   "title": "ICT-arkkitehtuurin asiantuntijapalvelut puitejärjestely",
+   "url": "https://ted.europa.eu/en/notice/-/detail/905655-2026"
+  },
+  "status": "expected",
+  "subject": {
+   "cpv_group": "72",
+   "label": "IT services: consulting, software development, Internet and support",
+   "title": "ICT-arkkitehtuurin asiantuntijapalvelut puitejärjestely"
+  },
+  "value_eur": null,
+  "window": {
+   "from": "2026-12-30",
+   "to": "2027-02-27"
+  }
+ },
+ "flag_id": "rerun-failed:905655-2026",
+ "outcome": {
+  "as_of": "2026-12-30",
+  "call": {
+   "date": "2026-12-30",
+   "id": "909822-2026",
+   "kind": "call",
+   "source": "ted",
+   "title": "ICT-arkkitehtuurin asiantuntijapalvelut puitejärjestely",
+   "url": "https://ted.europa.eu/en/notice/-/detail/909822-2026"
+  },
+  "note": "Not part of the proof: the call is public, check it at its URL.",
+  "result": "hit",
+  "status": "published"
+ },
+ "proof": {
+  "index": 2092,
+  "leaves": 2156,
+  "path": [
+   "216e8636b1cbc32cd1768d128519b07536d36994a507b05f5a1bfeea6f97da05",
+   "bf088581f2c34d7a6d8eeda36cf43fb693d5ccc9f162c2e4a959ac8d9e3f9a15",
+   "f6ab8784976c5fcb0a87c8ad2ca2d7c00baa25a41ad37088fbd3043165aee4c3",
+   "8d618fc8ebcfe74059baf5cbcedb1530729c097e88e0fb3ff0af658b1b301ac4",
+   "12354e8540127f12951333e2d043a2891ce56ea47efe6948affef50636551243",
+   "01667dc76de01e03ea352af190ba882664e6020c7d2493919d718cd7cc386852",
+   "fc1a6322dc5a485ea16172e4cf6b6937906c0f4f06beb564828ba26c69a2c3d0",
+   "040e1a2fbf3960fd4a8141958c6239891f8eb2b65d0575e6d2c30de54c77a8b1"
+  ]
+ },
+ "salt": "6b1ea81b7595e12e0413bc587ce507a3",
+ "seal": {
+  "file": "seals/2026-12-29.json",
+  "merkle_root": "2cc2793d39dd79ed35318afce12e63f7c013aef46f23acd4afba2f71a1a558ad",
+  "n": 22,
+  "sealed_at": "2026-12-29T04:15:01Z"
+ }
+}

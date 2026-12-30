@@ -1,0 +1,107 @@
+{
+ "flag": {
+  "buyer": {
+   "name": "Tuomi Logistiikka Oy",
+   "nuts": null,
+   "org_id": "2722581-6"
+  },
+  "country": "FI",
+  "created_at": "2026-12-08T14:04:14Z",
+  "expected_date": null,
+  "flag_id": "rerun-failed:755334-2026",
+  "likely": {
+   "from": "2026-11-02",
+   "rule_record": {
+    "chance": 39.52,
+    "evidence_path": "evidence/backtest-likely-window-2026-12-08/results.json",
+    "hits": 310,
+    "lift": 7.8441,
+    "median_lead_days": 9.0,
+    "n": 1550,
+    "population": "Held-out: the rule's FI TED signals published 2025-26 (1550), the same signals and random-date control as its original backtest; window set from the 350 hits among 908 training signals (published 2023-24); 0 of 1000 random-date draws as good. Definition: evidence/backtest-likely-window-2026-12-08/README.md",
+    "tested_on": [
+     "FI"
+    ],
+    "window": "+3..+22 days after the award notice"
+   },
+   "to": "2026-11-21"
+  },
+  "playbook": [
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Set a Hilma alert on this buyer and check its procurement plan"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Request the current contract, award decision and comparison table"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Line up references and partners"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Bid / no-bid when the call is published"
+   }
+  ],
+  "published": null,
+  "respond_by": null,
+  "rule_id": "rerun-failed",
+  "signal": {
+   "date": "2026-10-30",
+   "id": "755334-2026",
+   "kind": "lot-closed-no-winner",
+   "source": "ted",
+   "title": "Jälki-ilmoitus: Hammasimplantit ja hammaskirurgian biomateriaalit",
+   "url": "https://ted.europa.eu/en/notice/-/detail/755334-2026"
+  },
+  "status": "window-open",
+  "subject": {
+   "cpv_group": "33",
+   "label": "Medical equipments, pharmaceuticals and personal care products",
+   "title": "Jälki-ilmoitus: Hammasimplantit ja hammaskirurgian biomateriaalit"
+  },
+  "value_eur": null,
+  "window": {
+   "from": "2026-10-31",
+   "to": "2026-12-29"
+  }
+ },
+ "flag_id": "rerun-failed:755334-2026",
+ "outcome": {
+  "as_of": "2026-12-30",
+  "call": null,
+  "note": "Not part of the proof: the call is public, check it at its URL.",
+  "result": "miss",
+  "status": "window-passed"
+ },
+ "proof": {
+  "index": 1571,
+  "leaves": 2173,
+  "path": [
+   "43862524987c94f61c8b40ab0eef6543bb65b2f67782f4bc3d0cfd94cc20db47",
+   "900c66ed018011f75add5452ef1536943f7a9b46fac19f6be359980c4ae5a128",
+   "a452649bdb13b9fba8cc2f5f89678debf5596a6a5558c129d52df4bf046bb720",
+   "e0821d871f9dea3590f43b70504cb687cba3ac3ee00f18f6ee0ee769a84f58fa",
+   "fdbf3692c47a2d5bce71f595b5db122673b18ed06e4c8428701ceb3ed693c811",
+   "cd438897a977190605f88bf0e47e9f3b836034a91b1ac14131758e419c7cb86c",
+   "1e736f92842fde9113ddca4e99f7c8d6c59ee893116aae6abc7628d7fe58e40a",
+   "53fc5e14e9125877432572f5b859fe1e8ef33daf91965d5eb8c16c059146faec",
+   "b789614dbc6a370d6f2b1a2e6ddd6050d1685d9d380150ad8ace298a62aa5ad8",
+   "f12fd9b46f127df971cdbde85240c32d30b6255427f5e0a25fbd31707ce4599d",
+   "e81aa7adae670dc075bf64f0a17d8a5440cd23cef58cf6c2cefac07220e46712",
+   "c3473dc28d7ed7c592993667709ec0c6b8de3999e9ba9de5d1a311aff585612b"
+  ]
+ },
+ "salt": "c77d32730013dabe1ab4e2725620dfbf",
+ "seal": {
+  "file": "seals/2026-12-21.json",
+  "merkle_root": "1e884bf325958b1c9af97ccb54b34bed8f26bfb8faea48d8ac7c81b2c455be22",
+  "n": 14,
+  "sealed_at": "2026-12-21T04:15:04Z"
+ }
+}
