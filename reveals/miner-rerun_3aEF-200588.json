@@ -1,0 +1,98 @@
+{
+ "flag": {
+  "buyer": {
+   "name": "Pääkaupunkiseudun Kierrätyskeskus Oy",
+   "nuts": "FI1B1",
+   "org_id": "0809814-5"
+  },
+  "country": "FI",
+  "created_at": "2026-12-11T04:15:00Z",
+  "expected_date": null,
+  "flag_id": "miner-rerun:EF-200588",
+  "likely": null,
+  "playbook": [
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Set a Hilma alert on this buyer and check its procurement plan"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Request the current contract, award decision and comparison table"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Line up references and partners"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Bid / no-bid when the call is published"
+   }
+  ],
+  "published": null,
+  "respond_by": null,
+  "rule_id": "miner-rerun",
+  "signal": {
+   "date": "2026-12-11",
+   "id": "EF-200588",
+   "kind": "cancellation",
+   "source": "hilma",
+   "title": "KESKEYTYSILMOITUS Kuorma-auto 2026",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/41506/enotice/200588"
+  },
+  "status": "window-open",
+  "subject": {
+   "cpv_group": "34",
+   "label": "Transport equipment and auxiliary products to transportation",
+   "title": "KESKEYTYSILMOITUS Kuorma-auto 2026"
+  },
+  "value_eur": null,
+  "window": {
+   "from": "2026-12-12",
+   "to": "2027-02-09"
+  }
+ },
+ "flag_id": "miner-rerun:EF-200588",
+ "outcome": {
+  "as_of": "2026-12-31",
+  "call": {
+   "date": "2026-12-30",
+   "id": "EF-202109",
+   "kind": "call",
+   "source": "hilma",
+   "title": "Kuorma-auto 2027 KIERKE",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/42449/enotice/202109"
+  },
+  "note": "Not part of the proof: the call is public, check it at its URL.",
+  "result": "hit",
+  "status": "published"
+ },
+ "proof": {
+  "index": 2019,
+  "leaves": 2173,
+  "path": [
+   "043c790b7b052cc8b0c6abe7b5d31423947135ec144d55391dc0f81fd32f0637",
+   "5fc2d2a4b9831daef8e825cae85f39fac041c584c8923076da96bbabff4ba823",
+   "6d12a69bcc21a014d9b14eacfda498217efa4c4ade10ee479ecfef0c9b33da25",
+   "3bcfa10029e9e3abd2cd50bc5e883453f0d4182a14dfd0b49b84c070ca5791c9",
+   "f494f3ae3c6b453118e8d419105d4cd1071db74761373eb0cd4ab056f0b54046",
+   "10a8f06c0d1f03be637c3613593dccb91ef9e6fda0de1c14fe851e8f9f14b061",
+   "c391008af0937f9c97466b86e621dffe54cef5c6443842848db046196426526a",
+   "c2e89e287638353aca2ae40f1ab3cb157c02e207891723f9e5e987691d83f95d",
+   "25e6976b9123b43a8a4c0087c72ba1502a3f7ae04337eae129d908081f7bd8f1",
+   "f12fd9b46f127df971cdbde85240c32d30b6255427f5e0a25fbd31707ce4599d",
+   "e81aa7adae670dc075bf64f0a17d8a5440cd23cef58cf6c2cefac07220e46712",
+   "c3473dc28d7ed7c592993667709ec0c6b8de3999e9ba9de5d1a311aff585612b"
+  ]
+ },
+ "salt": "a47f49b620563c2744a89c29b2320814",
+ "seal": {
+  "file": "seals/2026-12-21.json",
+  "merkle_root": "1e884bf325958b1c9af97ccb54b34bed8f26bfb8faea48d8ac7c81b2c455be22",
+  "n": 14,
+  "sealed_at": "2026-12-21T04:15:04Z"
+ }
+}

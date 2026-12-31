@@ -1,0 +1,96 @@
+{
+ "flag": {
+  "buyer": {
+   "name": "Ruokavirasto",
+   "nuts": "FI199",
+   "org_id": "2911686-7"
+  },
+  "country": "FI",
+  "created_at": "2026-12-08T14:04:14Z",
+  "expected_date": null,
+  "flag_id": "search-pin-in-consulting-and-social:866339-2025",
+  "likely": null,
+  "playbook": [
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Set a Hilma alert on this buyer and check its procurement plan"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Watch for the market consultation or PIN and register when it opens"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Answer the RFI or comment on the draft documents"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Line up references and partners"
+   },
+   {
+    "due": null,
+    "offset_days": null,
+    "step": "Bid / no-bid when the call is published"
+   }
+  ],
+  "published": null,
+  "respond_by": null,
+  "rule_id": "search-pin-in-consulting-and-social",
+  "signal": {
+   "date": "2025-12-30",
+   "id": "866339-2025",
+   "kind": "pin",
+   "source": "ted",
+   "title": "Tietopyyntö: Hygieniapassien hankinta",
+   "url": "https://ted.europa.eu/en/notice/-/detail/866339-2025"
+  },
+  "status": "window-open",
+  "subject": {
+   "cpv_group": "79",
+   "label": "Business services: law, marketing, consulting, recruitment, printing and security",
+   "title": "Tietopyyntö: Hygieniapassien hankinta"
+  },
+  "value_eur": null,
+  "window": {
+   "from": "2026-02-28",
+   "to": "2026-12-30"
+  }
+ },
+ "flag_id": "search-pin-in-consulting-and-social:866339-2025",
+ "outcome": {
+  "as_of": "2026-12-31",
+  "call": null,
+  "note": "Not part of the proof: the call is public, check it at its URL.",
+  "result": "miss",
+  "status": "window-passed"
+ },
+ "proof": {
+  "index": 416,
+  "leaves": 2173,
+  "path": [
+   "7d8eb36212b6d41bd097e48b63ad23df09e9b50bc662d1afa005cb7907d889b7",
+   "bbac536c8cc8997d190255387055bab70b3efde0d5f4148ccd48b8d4f2be72e9",
+   "790f6cb3a791052e2ee9962f48740704ff0f13d3002aff31439a4f0a9334999c",
+   "c815b9e4a7a1284dc42ee0ec39ba1219d7bcd10f9177a9ff24eefbbc17b3473b",
+   "96e803977be46fece6b415fc92f985ce16c3f7e5ba774d056a6ed364100a8b7f",
+   "9b208d27ce0638d16169da129c8959300ddd6dbb3c7014638ad92fdca415af0c",
+   "90e75abdcba8d2d45627e29023df60b237481e8f6a52fd5ec2903f9c5903e052",
+   "47ffb45c53cfcceaca27974d4beaeebee94b082a74ca2a2a7d8c22abae749b41",
+   "504f4d884b59730191f6e7b480855fe2e1c6396d2d7b4adabf3bd4d4eeeb69a2",
+   "f189678a666b276e96616e221b6e06f08eba234bc50394d25913707a0c082826",
+   "c4f377f8d3c404389a31d3e5f1cda8a191124ad13c2528fd04b1898cf2fa23b3",
+   "c3473dc28d7ed7c592993667709ec0c6b8de3999e9ba9de5d1a311aff585612b"
+  ]
+ },
+ "salt": "4a16d1826917f161a02deefdc6b26562",
+ "seal": {
+  "file": "seals/2026-12-21.json",
+  "merkle_root": "1e884bf325958b1c9af97ccb54b34bed8f26bfb8faea48d8ac7c81b2c455be22",
+  "n": 14,
+  "sealed_at": "2026-12-21T04:15:04Z"
+ }
+}
